@@ -10,7 +10,7 @@ CORPUS_SET ?= pilot
 
 .DEFAULT_GOAL := help
 
-.PHONY: help check fmt-check lint test vuln corpus
+.PHONY: help check fmt-check lint test vuln corpus generate generate-check
 
 help: ## This help
 	@awk 'BEGIN {FS = ":.*?## "} /^[a-zA-Z0-9_-]+:.*?## / {printf "%-12s %s\n", $$1, $$2}' $(MAKEFILE_LIST)
@@ -35,6 +35,12 @@ test: $(VENV_STAMP) ## Validate examples and catalog contracts; check the corpus
 
 corpus: $(VENV_STAMP) ## Extract and verify catalog mappings from pinned vendor sources
 	$(VENV_PY) corpus/run.py --set "$(CORPUS_SET)" $(CORPUS_ARGS)
+
+generate: ## Rebuild every devices/ contract from its locked vendor source (downloads; needs pdftotext)
+	$(MAKE) corpus CORPUS_SET=all CORPUS_ARGS="--write-catalog $(CORPUS_ARGS)"
+
+generate-check: ## Rebuild every contract from its locked vendor source and compare it with devices/ (downloads)
+	$(MAKE) corpus CORPUS_SET=all
 
 vuln: $(VENV_STAMP) ## Audit the pinned Python tooling dependencies (network)
 	$(VENV_PY) -m pip install --quiet $(PIP_AUDIT)

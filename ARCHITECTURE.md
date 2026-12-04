@@ -36,3 +36,5 @@ The schema lives under its version (`schema/0.1/`). Versioning rules are in sect
 
 The [corpus runner](corpus/README.md) checks reviewed mappings against vendor files stored outside the checkout.
 Runtime and editor tooling lives in the repositories the proposal plans: `go-openmodbus`, `py-openmodbus` and `openmodbus-studio`.
+
+The repository holds no Go code and no library: nothing here runs application code, starts goroutines or takes locks. The lifecycle matrix (L1 to L16) and the callback isolation rows (C1 to C12) of the organisation's standards (`standards/lifecycle.md`, `standards/concurrency.md`) therefore do not apply here.
