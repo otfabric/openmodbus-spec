@@ -3,11 +3,15 @@ exceptions:
   - rule: GO-007
     scope: Makefile
     justification: >-
-      This repository is a specification: JSON Schema, YAML examples and text.
-      It generates no file, so generate and generate-check would be empty, and
-      it has no code to measure, so coverage would report nothing. `make check`
-      already validates every example against the schema.
+      The repository has no Go code: it is a specification (JSON Schema, YAML,
+      text) with Python tooling that checks it. That tooling has no unit-test
+      suite whose coverage a `coverage` target would measure; it is exercised
+      end to end instead. `make check` validates every example and device
+      contract against the schema and checks the corpus manifest and roster
+      offline, and `make generate-check` re-extracts every contract from its
+      locked vendor source and compares it with devices/, as the weekly Corpus
+      source health workflow does.
     owner: bartvanbos
-    reviewed: "2026-10-31"
-    reconsider: "when the repository gains generated files or executable code"
+    reviewed: "2026-12-04"
+    reconsider: "when the repository gains Go code or a unit-test suite for its tooling"
     ref: Makefile

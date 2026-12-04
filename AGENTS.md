@@ -8,7 +8,7 @@ devices and language-neutral decode/encode vectors. Reviewed vendor contracts an
 
 ## Organisation standards
 
-This repository follows **otfabric/engineering policy 1.2**, profile **information-model** (`.otfabric/policy.yaml`). Where this file and the organisation standards disagree, this file wins for this repository; say so in your report.
+This repository follows **otfabric/engineering policy 1.9**, profile **information-model** (`.otfabric/policy.yaml`). Where this file and the organisation standards disagree, this file wins for this repository; say so in your report.
 
 ## Where the truth lives
 
