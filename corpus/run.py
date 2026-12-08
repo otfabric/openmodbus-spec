@@ -138,7 +138,8 @@ def cached_source(source, lock, cache, offline):
                 data = response.read(read_limit(lock))
             verify(data, lock, url)
         except (CorpusError, OSError) as exc:
-            failures.append(f"{url}: {exc}")
+            # verify() names the URL itself; keep it once, with the reason in parentheses.
+            failures.append(f"{url} ({str(exc).removeprefix(f'{url}: ')})")
             continue
 
         cache.mkdir(mode=0o700, parents=True, exist_ok=True)
@@ -149,7 +150,7 @@ def cached_source(source, lock, cache, offline):
             temp_path.replace(path)
         return data
 
-    raise CorpusError("No vendor URL returned the locked source: " + " | ".join(failures))
+    raise CorpusError("No vendor URL returned the locked source: " + "; ".join(failures))
 
 
 def load_extractor(name):

@@ -603,7 +603,7 @@ sources:
     - id: fronius-datamanager-modbus-manual
       publisher: Fronius International
       title: Fronius Datamanager - Modbus TCP and RTU, Operating instructions
-      revision: 033-24022026
+      revision: 035-02122026
       download_urls:
       - https://manuals.fronius.com/html/4204102049/en-US.html
       format: html
@@ -795,7 +795,7 @@ sources:
     - id: fronius-gen24-modbus-manual
       publisher: Fronius International
       title: Fronius GEN24 - Modbus TCP and RTU Operating instructions
-      revision: 034-28092026
+      revision: 035-02122026
       download_urls:
       - https://manuals.fronius.com/html/4204102649/en-US.html
       format: html
@@ -2460,11 +2460,11 @@ sources:
   schneider-electric-atv340-comm:
     publisher: Schneider Electric
     title: ATV340 - Communication Parameters
-    revision: NVE61728 v4.6
+    revision: NVE61728 V4.6 (IE41)
     landing_url: https://www.se.com/us/en/download/document/NVE61728/
     documentation_url: https://www.se.com/us/en/download/document/NVE61728/
     download_urls:
-    - https://download.se.com/files?p_Doc_Ref=NVE61728&p_enDocType=Software+-+Data+Library&p_File_Name=ATV340_Communication_parameters_NVE61728_V4.6.xlsx
+    - https://download.se.com/files?p_Doc_Ref=NVE61728&p_enDocType=Software+-+Data+Library&p_File_Name=ATV340-Communication-parameters-NVE61728-V4.6.xlsx
     format: xlsx
     extractor: schneider_electric_altivar_comm_xlsx
     evidence:
@@ -2503,7 +2503,7 @@ sources:
   schneider-electric-atv600-comm:
     publisher: Schneider Electric
     title: ATV600 - Communication Parameters
-    revision: EAV64332 V4.6
+    revision: EAV64332 V4.6IE48
     landing_url: https://www.se.com/us/en/download/document/EAV64332/
     documentation_url: https://www.se.com/us/en/download/document/EAV64332/
     download_urls:
@@ -3997,7 +3997,7 @@ sources:
     landing_url: https://www.se.com/us/en/download/document/NHA80944/
     documentation_url: https://www.se.com/us/en/download/document/NHA80944/
     download_urls:
-    - https://download.se.com/files?p_Doc_Ref=NHA80944&p_enDocType=Software+-+Data+Library&p_File_Name=ATV900-Communication-parameters-NHA80944-V4.6.xlsx
+    - https://download.se.com/files?p_Doc_Ref=NHA80944&p_enDocType=Software+-+Data+Library&p_File_Name=ATV900_Communication_parameters_NHA80944_V4.6.xlsx
     format: xlsx
     extractor: schneider_electric_altivar_comm_xlsx
     evidence:

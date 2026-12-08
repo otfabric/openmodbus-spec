@@ -17,8 +17,8 @@ from sourcelib import pdf_page_count, pdf_pages, require, xlsx_rows
 
 WORKBOOKS = {
     "atv320": ("NVE41316", "V3.5", "ATV320 - Communication Parameters"),
-    "atv340": ("NVE61728", "v4.6", "ATV340 - Communication Parameters"),
-    "atv600": ("EAV64332", "V4.6", "ATV600 - Communication Parameters"),
+    "atv340": ("NVE61728", "V4.6 (IE41)", "ATV340 - Communication Parameters"),
+    "atv600": ("EAV64332", "V4.6IE48", "ATV600 - Communication Parameters"),
     "atv900": ("NHA80944", "V4.6", "ATV900 - Communication Parameters"),
 }
 # selector: (evidence id, manual reference on the title page, manual title on the title page)

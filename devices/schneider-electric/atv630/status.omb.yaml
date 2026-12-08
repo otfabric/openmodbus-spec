@@ -28,7 +28,7 @@ device:
   documentation:
   - title: ATV600 - Communication Parameters
     url: https://www.se.com/us/en/download/document/EAV64332/
-    revision: EAV64332 V4.6
+    revision: EAV64332 V4.6IE48
   - title: Altivar Process Modbus Serial Link Manual (Embedded)
     url: https://www.se.com/us/en/download/document/EAV64325/
     revision: EAV64325.01, 11/2014

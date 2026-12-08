@@ -42,7 +42,7 @@ device:
     revision: 1.1.7-0
   - title: Fronius Datamanager - Modbus TCP and RTU, Operating instructions
     url: https://manuals.fronius.com/html/4204102049/en-US.html
-    revision: 033-24022026
+    revision: 035-02122026
 defaults:
   table: holding_register
   access: r

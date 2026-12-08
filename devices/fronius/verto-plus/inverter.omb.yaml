@@ -44,7 +44,7 @@ device:
     revision: 1.2.7-2
   - title: Fronius GEN24 - Modbus TCP and RTU Operating instructions
     url: https://manuals.fronius.com/html/4204102649/en-US.html
-    revision: 034-28092026
+    revision: 035-02122026
 defaults:
   table: holding_register
   access: r

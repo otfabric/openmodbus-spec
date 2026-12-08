@@ -655,7 +655,7 @@ classes:
         (Complete Map + model sheets), St.csv and StVnd.csv in memory.
     - id: fronius-datamanager-modbus-manual
       title: Fronius Datamanager - Modbus TCP and RTU, Operating instructions (HTML)
-      revision: 033-24022026
+      revision: 035-02122026
       url: https://manuals.fronius.com/html/4204102049/en-US.html
       landing_url: https://manuals.fronius.com/html/4204102049/en-US.html
       format: html
@@ -664,7 +664,7 @@ classes:
       notes: >-
         Pinned as an evidence document of fronius-primo-sunspec-maps (staging lock; normalize not needed). Fetched
         four times with corpus-fetch/1, identical; run.py fetched and verified it live. It has no register tables
-        (it points to QR-link/0006). The extractor parses each <article title=...> and requires: edition 033-24022026;
+        (it points to QR-link/0006). The extractor parses each <article title=...> and requires: edition 035-02122026;
         the four Register addresses statements; the worked RTU read in that section (register 40005 requested at
         address 40004 = 0x9C44, offset 1; the 4-register reply 46 72 6F 6E 69 75 73 00 equals the workbook Mn value
         'Fronius', so strings are one ASCII character per byte, high byte first, registers ascending); the Unavailable
@@ -672,6 +672,11 @@ classes:
         sunssf statement; Float = 1 (standard) / int+SF = 2, matched to the workbook F_ModelType enum; the SunSpec
         and Fronius Operating Codes tables, matched to St.csv and StVnd.csv. Mutation tests (address, example frame,
         example bytes, sentinel, edition, state name changed; evidence missing) all raise. Closes c03-fronius-companion-evidence.
+        Relocked on 2026-12-09 from edition 033-24022026 to 035-02122026 (Last-Modified 2026-12-02), fetched twice
+        with identical bytes. Text changes: the worked RTU read is joined onto fewer lines, a new section "Multiple
+        Inverter Control with Modbus RTU", corrected signs in the storage-window examples, "NOTE!" now "NOTE", and
+        the copyright year. Every statement the extractor requires is unchanged and the contracts differ only in
+        the recorded edition.
     - title: Fronius Primo 3.0-1 - 8.2-1 Operating Instructions (HTML)
       revision: 030-15102024
       url: https://manuals.fronius.com/html/4204102165/en.html
@@ -932,7 +937,7 @@ classes:
     - id: fronius-gen24-modbus-manual
       title: >-
         Fronius GEN24 - Modbus TCP and RTU Operating instructions (evidence for fronius-gen24-modbus)
-      revision: 034-28092026 (version marker in the HTML navigation)
+      revision: 035-02122026 (version marker in the HTML navigation)
       url: https://manuals.fronius.com/html/4204102649/en-US.html
       landing_url: https://manuals.fronius.com/html/4204102649/en-US.html
       format: html
@@ -941,7 +946,9 @@ classes:
       notes: >-
         Pinned as an evidence document (not mapped). Same bytes on three fetches (two on 2026-11-13, one by run.py
         with an empty cache). Also checked: "sunssf" is a signed 16-bit integer; "TCP: The unit-id of the inverter
-        is always 0x01"; RTU slave ID set in the web interface.
+        is always 0x01"; RTU slave ID set in the web interface. Relocked on 2026-12-09 from edition 034-28092026
+        to 035-02122026 (Last-Modified 2026-12-02), fetched twice with identical bytes; the text changes only in
+        the edition marker and "NOTE!" now "NOTE", and the contracts differ only in the recorded edition.
   - vendor: OutBack Power
     slug: outback-power
     models:
@@ -2287,22 +2294,30 @@ classes:
         Cells read as cached values via sourcelib.xlsx_rows; provenance as sheet!cell ranges.
     - id: schneider-electric-atv340-comm
       title: ATV340 - Communication Parameters
-      revision: NVE61728 v4.6
-      url: https://download.se.com/files?p_Doc_Ref=NVE61728&p_enDocType=Software+-+Data+Library&p_File_Name=ATV340_Communication_parameters_NVE61728_V4.6.xlsx
+      revision: NVE61728 V4.6 (IE41)
+      url: https://download.se.com/files?p_Doc_Ref=NVE61728&p_enDocType=Software+-+Data+Library&p_File_Name=ATV340-Communication-parameters-NVE61728-V4.6.xlsx
       landing_url: https://www.se.com/us/en/download/document/NVE61728/
       format: xlsx
       http_status: 200
       admitted: true
-      notes: LCR units read "Refer to programming manual", so motor current is left out.
+      notes: >-
+        LCR units read "Refer to programming manual", so motor current is left out. Republished on 2026-12-03 as
+        version 4.6 under the file name ATV340-Communication-parameters-NVE61728-V4.6.xlsx (the old name returns
+        404). Relocked on 2026-12-09, fetched twice with identical bytes: the Parameters, Enumerations and
+        Registers sheets are unchanged cell for cell; the Instructions version cell reads "V4.6 (IE41)" (was "v4.6").
     - id: schneider-electric-atv600-comm
       title: ATV600 - Communication Parameters
-      revision: EAV64332 V4.6
+      revision: EAV64332 V4.6IE48
       url: https://download.se.com/files?p_Doc_Ref=EAV64332&p_enDocType=Software+-+Data+Library&p_File_Name=ATV600-Communication-parameters-EAV64332-V4.6.xlsx
       landing_url: https://www.se.com/us/en/download/document/EAV64332/
       format: xlsx
       http_status: 200
       admitted: true
-      notes: LCR units read "Refer to programming manual", so motor current is left out.
+      notes: >-
+        LCR units read "Refer to programming manual", so motor current is left out. Republished on 2026-12-03 as
+        version 4.6 under the same file name. Relocked on 2026-12-09, fetched twice with identical bytes: the
+        Parameters, Enumerations and Registers sheets are unchanged cell for cell; the Instructions version cell
+        reads "V4.6IE48" (was "V4.6").
     - id: schneider-electric-atv320-modbus-manual
       title: Altivar Machine 320 Modbus Serial Link Manual
       revision: NVE41308.01, 04/2016
@@ -4400,7 +4415,7 @@ work_items:
   summary: No stated register order for 32/64-bit values; AC lifetime energy left out.
   evidence: >-
     Inverter_Register_Map_Int&SF_v1.0: WH 40094-40095 uint32 (Complete Map row 51), Evt1 40110-40111 uint32, ActWh
-    40187-40190 acc64, F_Site_Energy_Total 510-513 uint64. Datamanager manual 033-24022026 only says '2 registers
+    40187-40190 acc64, F_Site_Energy_Total 510-513 uint64. Datamanager manual 035-02122026 only says '2 registers
     = 32 bit value' and refers to the SunSpec Alliance specifications for register addresses. Its worked read covers
     a string only (byte order within a register, ascending registers), not a 32-bit value.
   detail: >-
@@ -7158,7 +7173,7 @@ work_items:
     gen24-modbus-api-external-docs.zip 1.2.7-2: every measurement of the float inverter model (11x/113) and meter
     model (21x) is a float32, e.g. Gen24_Primo_Symo_Inverter_Register_Map_Float_ROW.xlsx Complete Map row 29 (W,
     registers 40092-40093) and Smart_Meter_Register_Map_Float.xlsx row 32 (W, 40098-40099); no sheet states an order.
-    Manual 034-28092026: The Modbus Protocol > General, 'individual data points may also cover several data blocks
+    Manual 035-02122026: The Modbus Protocol > General, 'individual data points may also cover several data blocks
     (e.g., 2 registers = 32 bit value)'; General > Unavailable data records, 'float32 (range see IEEE 754): 0x7FC00000
     (NaN)', 'in accordance with the SunSpec specification'; the worked frames in Register addresses cover a string
     read and a one-register write. Workbook SID row (register 40001-40002): uint32 '0x53756e53 ('SunS')'.
@@ -7191,7 +7206,7 @@ work_items:
     The SunSpec document that the Fronius manual links states the 32-bit register order, but sunspec.org blocks
     the corpus client.
   evidence: >-
-    Manual 034-28092026, Immediate Control Model (123) > Power reduction: 'Further information can be found at:
+    Manual 035-02122026, Immediate Control Model (123) > Power reduction: 'Further information can be found at:
     http://sunspec.org/wp-content/uploads/2015/06/SunSpec-Information-Models-12041.pdf'. GET of the https URL with
     corpus-fetch/1 on 2026-11-14 (twice): HTTP 403, body 'Just a moment...', header 'cf-mitigated: challenge'; the
     same for https://sunspec.org/ and https://sunspec.org/specifications/. An Internet Archive capture of the PDF
@@ -7214,7 +7229,7 @@ work_items:
     The manual that supplies the address base and the not-available values is titled for the GEN24 and never names
     the Tauro or the Verto.
   evidence: >-
-    Manual 034-28092026: title 'Fronius GEN24 - Modbus TCP and RTU'; the words Tauro and Verto do not occur (HTML
+    Manual 035-02122026: title 'Fronius GEN24 - Modbus TCP and RTU'; the words Tauro and Verto do not occur (HTML
     and PDF edition 42,0410,2649). It links gen24-modbus-api-external-docs.zip (General > Register maps and QR-link/0024)
     as its register tables; that archive holds the Tauro, Tauro ECO and Verto workbooks (_CHANGELOG.TXT 1.2.0-1
     'added Verto register maps'). The manual's int+SF start addresses of models 120, 121, 122 and 160 (40121, 40149,

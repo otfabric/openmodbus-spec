@@ -58,9 +58,9 @@ sources:
     size: 268282
     verified_on: '2026-11-13'
   fronius-datamanager-modbus-manual:
-    sha256: 771dbd3855c2b775d27ece7b609593a3778514ead79a710c585f6f843004bc4b
-    size: 484521
-    verified_on: '2026-11-13'
+    sha256: 4826bb323578de08fb88938a941b4a9c0bb1868a7dee1c5b7a6853c928235bb1
+    size: 491374
+    verified_on: '2026-12-09'
   solis-grid-rs485-modbus:
     sha256: 41f04d5080839bd1d1a8a95fcd9a26f9d8cd5ad342eb5e812812a713472f1766
     size: 959385
@@ -70,9 +70,9 @@ sources:
     size: 1048162
     verified_on: '2026-11-13'
   fronius-gen24-modbus-manual:
-    sha256: 4274a624785c9bb16f06ad6825a5eaed4abf14e4c5b23bf82d322b2e91572ed2
-    size: 506833
-    verified_on: '2026-11-13'
+    sha256: 4b329150c8dd4383fb9bedbac0e46335094a7aa89034c39b2b6068ac19a36a89
+    size: 507547
+    verified_on: '2026-12-09'
   schneider-electric-conext-modbus-maps-v4:
     sha256: b878d0f0bc3415f9798bb19cd5a8647dc793576da9bc3d032d7e6ad948eb8f8d
     size: 1002899
@@ -210,17 +210,17 @@ sources:
     size: 4697136
     verified_on: '2026-11-13'
   schneider-electric-atv340-comm:
-    sha256: 083dcdee0fd99f11c881650fab5b3d641c9b190eb32f99941bbcce09cb57129d
-    size: 311538
-    verified_on: '2026-11-13'
+    sha256: 0e3efddddb1a039225abc9f660dff7cd280ebdc4f48d724a3b411393e71ff43f
+    size: 319184
+    verified_on: '2026-12-09'
   schneider-electric-atv340-modbus-manual:
     sha256: 9073c5113d8f5ad5b5a7cfc60897e2b6214496d9ba399aa3facea65a455eef33
     size: 4687830
     verified_on: '2026-11-13'
   schneider-electric-atv600-comm:
-    sha256: 36eb0ace9b911c84c53d099f1d0821f129c41e07309767f94862b1c384486b3c
-    size: 348005
-    verified_on: '2026-11-13'
+    sha256: 3f0991954278df14de48d3586bdbbf8927b3b4b3ade3774b57ec6b235ebb9ecb
+    size: 348160
+    verified_on: '2026-12-09'
   schneider-electric-atv600-modbus-manual:
     sha256: 311159d00ab3f71fddc5163588f11911c3e7f3d8bbcca9065e6ff35f74f22f3e
     size: 5255767
@@ -366,9 +366,9 @@ sources:
     size: 923113
     verified_on: '2026-11-14'
   schneider-electric-atv900-comm:
-    sha256: 0092346e02191c8e9b38b783b7317e9cec3534e3a17eef28d0f5f5cb90481f25
-    size: 351544
-    verified_on: '2026-11-14'
+    sha256: d157757ae17affad6acc3e9d1c02b0fb6044f60c449a57990defe650d616a790
+    size: 352438
+    verified_on: '2026-12-09'
   schneider-electric-atv900-modbus-manual:
     sha256: 1e80607af0c700b74874dbe71a7d9a72f4aa84ae190d31a49f6714c39ba39ea4
     size: 1447807
