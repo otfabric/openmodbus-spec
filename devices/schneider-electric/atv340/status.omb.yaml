@@ -26,7 +26,7 @@ device:
   documentation:
   - title: ATV340 - Communication Parameters
     url: https://www.se.com/us/en/download/document/NVE61728/
-    revision: NVE61728 v4.6
+    revision: NVE61728 V4.6 (IE41)
   - title: Altivar Machine ATV340 Modbus Serial Line Manual
     url: https://www.se.com/us/en/download/document/NVE61654/
     revision: NVE61654.01, 06/2016

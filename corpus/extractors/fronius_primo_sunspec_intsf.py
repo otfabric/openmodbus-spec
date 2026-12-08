@@ -19,7 +19,7 @@ import re
 from sourcelib import csv_rows, require, xlsx_rows, xlsx_sheets, zip_member
 
 MANUAL = "fronius-datamanager-modbus-manual"
-MANUAL_EDITION = "033-24022026"
+MANUAL_EDITION = "035-02122026"
 
 FOLDER = "SE_EI_Modbus_Sunspec_Maps_State_Codes_Events/"
 WORKBOOK = FOLDER + "Inverter_Register_Map_Int&SF_v1.0_with_SYMOHYBRID_MODEL_124.xlsx"
